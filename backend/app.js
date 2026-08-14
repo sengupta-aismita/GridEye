@@ -26,10 +26,12 @@ app.use(
 import healthCheckRouter from "./src/routes/healthcheck.routes.js";
 import authRouter from "./src/routes/auth.routes.js";
 import sensorRouter from "./src/routes/sensor.routes.js"
+import detectionRouter from "./src/routes/detection.routes.js";
 
 app.use("/api/v1/healthcheck", healthCheckRouter);
 app.use("/api/v1/auth", authRouter);
-app.use("/api/v1/sensor", sensorRouter)
+app.use("/api/v1/sensor", sensorRouter);
+app.use("/api/v1/detection", detectionRouter);
 
 
 export default app;
